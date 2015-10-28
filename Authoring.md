@@ -1,12 +1,10 @@
 # Canonical models
 
-1. Basic model with pens and fast-living rats  
+1. Basic model with pens
      http://concord-consortium.github.io/sepa-models/pens.html
-2. Model with pens and slow-living rats  
-     http://concord-consortium.github.io/sepa-models/lifespan.html
-3. Field model with fast-living rats  
+2. Basic field model
      http://concord-consortium.github.io/sepa-models/pens.html
-4. Authoring model: clone of (1) above, with JSON authoring  
+3. Authoring model: clone of (1) above, with JSON authoring  
      http://concord-consortium.github.io/sepa-models/authoring.html
 
 # Authoring
