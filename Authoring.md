@@ -6,7 +6,7 @@
      http://concord-consortium.github.io/sepa-models/lifespan.html
 3. Field model with fast-living rats  
      http://concord-consortium.github.io/sepa-models/pens.html
-4. Authoring model: clone of (1) above, with JSON authoring 
+4. Authoring model: clone of (1) above, with JSON authoring  
      http://concord-consortium.github.io/sepa-models/authoring.html
 
 # Authoring
