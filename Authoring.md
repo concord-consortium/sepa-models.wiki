@@ -15,7 +15,7 @@
 2. Select "View Text" in the authoring window, and copy the JSON to a new file
 3. Go to https://github.com/concord-consortium/sepa-models/tree/gh-pages and click on the html file you want to base you model off of (either pens.html or field.html)
 4. Click the Raw button at top, and copy the text to a new file
-5. Copy and paste the JSON from step 2 to replace everything between `window.CONFIG = {...}`
+5. Copy and paste the JSON from step 2 to replace after `// **** AUTHORS: Replace from here ***`
 6. Go back to https://github.com/concord-consortium/sepa-models/tree/gh-pages, click the + link under the yellow bar at the top to start a new file
 7. Copy and paste the file you created, give it a name with `.html`, and find it at http://concord-consortium.github.io/sepa-models/some-name.html
    If you are making a field model, name the file `[some-name]-field.html`
