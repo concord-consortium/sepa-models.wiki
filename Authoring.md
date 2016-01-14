@@ -43,11 +43,12 @@ You can make a new model from an existing one by
   "startingRats": 20,  
 >// these affect probability that the rats will get diabetes after sugar starts.  
 // time step is something small. get a feel for this.  
+
   "diabetes": {  
     "red": {  // for the red gene
-      "none": 0,  // no risk (red) alleles (both alleles are black)
-      "level1": 0.167, 	// 1 of the risk alleles, probability per time step. 
-      "level2": 0.25    	// 2 risk alleles  
+      "none": 0, 	 // no risk (red) alleles (both alleles are black)
+      "level1": 0.167, 	 // probability for 1 risk allele, per time step (heterozygote)
+      "level2": 0.25 	 // 2 risk alleles  
     },  
     "yellow": {  
       "none": 0,  
