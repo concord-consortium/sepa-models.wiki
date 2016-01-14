@@ -41,7 +41,7 @@ You can make a new model from an existing one by
     "dbb": 4  
   },  
 
->//  
+>// comment  
 
   "startingRats": 20,  
   "diabetes": {  
