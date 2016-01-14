@@ -17,7 +17,7 @@ You can make a new model from an existing one by
 
 ## Properties that are authorable
 
-The annotations below will throw errors, so do not copy/paste from here into the authoring page.
+The annotations below will throw errors, so do not copy/paste from here into the authoring page.  
 {  
   "populationGenetics": {  
 // minimum number of x rats with the genotype specified.  
