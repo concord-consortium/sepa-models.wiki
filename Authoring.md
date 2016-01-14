@@ -41,14 +41,12 @@ You can make a new model from an existing one by
     "dbb": 4  
   },  
   "startingRats": 20,  
-  "diabetes": {  
-    "red": {  
-      "none": 0,  
-      "level1": 0.167, 	// 1 of the risk alleles, probability per time step. 
- 
 >// these affect probability that the rats will get diabetes after sugar starts.  
 // time step is something small. get a feel for this.  
-
+  "diabetes": {  
+    "red": {  // for the red gene
+      "none": 0,  // no risk (red) alleles (both alleles are black)
+      "level1": 0.167, 	// 1 of the risk alleles, probability per time step. 
       "level2": 0.25    	// 2 risk alleles  
     },  
     "yellow": {  
