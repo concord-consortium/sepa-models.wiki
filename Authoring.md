@@ -77,9 +77,9 @@ You can make a new model from an existing one by
     ]  
   },  
 
-  "timeLimit": 60,  
+  "timeLimit": 60,   
 
->// these control whether/when the sim auto-stops and the popup message.
+>// this controls which graphs are available via the drop-down menu
 
   "timeLimitTitle": "Time!",  
   "timeLimitMessage": [  
