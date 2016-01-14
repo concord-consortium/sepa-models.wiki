@@ -8,7 +8,9 @@
      http://concord-consortium.github.io/sepa-models/authoring.html
 
 # Authoring
+## Properties that are authorable
 
+## Publishing the authored model
 1. Modify the authorable properties at http://concord-consortium.github.io/sepa-models/authoring.html until the model behaves the way you want it.
 2. Select "View Text" in the authoring window, and copy the JSON to a new file
 3. Go to https://github.com/concord-consortium/sepa-models/tree/gh-pages and click on the html file you want to base you model off of (either pens.html or field.html)
