@@ -20,17 +20,17 @@ You can make a new model from an existing one by
 The annotations below will throw errors, so do not copy/paste from here into the authoring page.
 {  
   "populationGenetics": { 	// minimum number of x rats with the genotype specified.  
-// could specify entire population this way.  
-    "a:DR,b:DR": 2,     		// note that the freqs of other alleles on these rats will be done   
-// according to the rules below for freq
-    "a:DR,a:DY,a:dbb,b:dbb": 2
-  },
-  "allele frequencies": {  	// left over rats and alleles that are not specified above 
-    "DR": 1, 	 // this is a 4:1 freq of drb to DR when not specified above (red allele red)
-    "drb": 4,	 // red allele black
-    "DY": 1,
-    "dyb": 4,
-    "DB": 1,
+>// could specify entire population this way.  
+    "a:DR,b:DR": 2,     		// note that the freqs of other alleles on these rats will be done  
+>// according to the rules below for freq  
+    "a:DR,a:DY,a:dbb,b:dbb": 2  
+  },  
+  "allele frequencies": {  	// left over rats and alleles that are not specified above   
+    "DR": 1, 	 // this is a 4:1 freq of drb to DR when not specified above (red allele red)  
+    "drb": 4,	 // red allele black  
+    "DY": 1,  
+    "dyb": 4,  
+    "DB": 1,  
     "dbb": 4
   },
   "startingRats": 20,
