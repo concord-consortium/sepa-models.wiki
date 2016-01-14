@@ -91,8 +91,8 @@ You can make a new model from an existing one by
   "environment": "pens",  	// or field  
   "species": "fast"		// if slow, you get the lifespan version   
 }  
+    
   
-
 
 ## Publishing the authored model
 1. Modify the authorable properties at http://concord-consortium.github.io/sepa-models/authoring.html until the model behaves the way you want it.
