@@ -8,13 +8,14 @@
      http://concord-consortium.github.io/sepa-models/authoring.html
 
 # Authoring
-## Properties that are authorable
 You can make a new model from an existing one by 
 - viewing source
 - copy/paste into the field on the authoring page
 - tweak
 - copy/paste into a new file
-- follow directions on the github page to publish
+- follow publishing directions below
+
+## Properties that are authorable
 
 The annotations below will throw errors, so do not copy/paste from here into the authoring page.
 
