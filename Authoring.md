@@ -45,7 +45,9 @@ You can make a new model from an existing one by
 // time step is something small. get a feel for this.  
 
   "diabetes": {  
-    "red": {  // for the red gene  
+    "red": {  
+
+>// for the red gene  
       "none": 0, 	 // no risk (red) alleles (both alleles are black)  
       "level1": 0.167, 	 // probability for 1 risk allele, per time step (heterozygote)  
       "level2": 0.25 	 // 2 risk alleles  
