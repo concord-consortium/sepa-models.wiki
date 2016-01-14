@@ -62,7 +62,7 @@ You can make a new model from an existing one by
       "level2": 0.25  
     }  
   },  
-  "chart": {  
+>  "chart": {  
     "options": [  
       "diabetes",  
       "weight",  
