@@ -17,7 +17,8 @@ You can make a new model from an existing one by
 
 ## Properties that are authorable
 
-The annotations below will throw errors, so do not copy/paste from here into the authoring page.  
+>The annotations below will throw errors, so do not copy/paste from here into the authoring page.  
+
 {  
   "populationGenetics": {  
 >// minimum number of rats with the genotype specified.  
@@ -30,7 +31,8 @@ The annotations below will throw errors, so do not copy/paste from here into the
     "a:DR,a:DY,a:dbb,b:dbb": 2  
   },  
   "allele frequencies": {  
-// left over rats and alleles that are not specified above   
+>// left over rats and alleles that are not specified above   
+
     "DR": 1, 	 // this is a 4:1 freq of drb to DR when not specified above (red allele red)  
     "drb": 4,	 // red allele black  
     "DY": 1,  
@@ -42,9 +44,11 @@ The annotations below will throw errors, so do not copy/paste from here into the
   "diabetes": {  
     "red": {  
       "none": 0,  
-      "level1": 0.167, 	// 1 of the risk alleles, probability per time step.  
-// these affect probability that the rats will get diabetes after sugar starts.  
+      "level1": 0.167, 	// 1 of the risk alleles, probability per time step. 
+ 
+>// these affect probability that the rats will get diabetes after sugar starts.  
 // time step is something small. get a feel for this.  
+
       "level2": 0.25    	// 2 risk alleles  
     },  
     "yellow": {  
