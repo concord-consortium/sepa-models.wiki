@@ -20,7 +20,7 @@ You can make a new model from an existing one by
 The annotations below will throw errors, so do not copy/paste from here into the authoring page.  
 {  
   "populationGenetics": {  
->// minimum number of x rats with the genotype specified.  
+>// minimum number of rats with the genotype specified.  
 // could specify entire population this way.  
 
     "a:DR,b:DR": 2,  
