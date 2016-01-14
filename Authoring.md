@@ -11,7 +11,7 @@
 You can make a new model from an existing one by 
 - viewing source
 - copy/paste into the field on the authoring page
-- tweak
+- tweak code until happy
 - copy/paste into a new file
 - follow publishing directions below
 
