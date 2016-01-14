@@ -40,6 +40,7 @@ You can make a new model from an existing one by
     "DB": 1,  
     "dbb": 4  
   },  
+
 >//  
   "startingRats": 20,  
   "diabetes": {  
