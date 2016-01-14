@@ -64,7 +64,11 @@ You can make a new model from an existing one by
       "level2": 0.25  
     }  
   },  
+
   "chart": {  
+
+>// this controls which graphs are available via the drop-down menu
+
     "options": [  
       "diabetes",  
       "weight",  
@@ -72,12 +76,19 @@ You can make a new model from an existing one by
       "diabetesTime"  
     ]  
   },  
+
   "timeLimit": 60,  
+
+>// these control whether/when the sim auto-stops and the popup message.
+
   "timeLimitTitle": "Time!",  
   "timeLimitMessage": [  
     "Sup?",  
     "Hi."  
   ],  
+
+>// below choses layout and speed of a rats lifetime.
+
   "environment": "pens",  	// or field  
   "species": "fast"		// if slow, you get the lifespan version   
 }  
