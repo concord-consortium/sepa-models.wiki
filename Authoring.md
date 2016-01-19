@@ -47,11 +47,11 @@ You can make a new model from an existing one by
   "diabetes": {  
     "red": {  
 
->// for the red gene  
+>// for the red gene, probability of getting diabetes, per time step  
 
-      "none": 0, 	 // no risk (red) alleles (both alleles are black)  
-      "level1": 0.167, 	 // probability of getting diabetes with 1 risk allele, per time step (heterozygote)  
-      "level2": 0.25 	 // 2 risk alleles  
+      "none": 0, 	 // no risk (red) alleles (homozygous black)  
+      "level1": 0.167, 	 // probability with 1 risk allele (heterozygote)  
+      "level2": 0.25 	 // 2 risk alleles (homozygous red)
     },  
     "yellow": {  
       "none": 0,  
