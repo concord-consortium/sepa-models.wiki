@@ -4,6 +4,8 @@
      http://concord-consortium.github.io/sepa-models/pens.html
 2. Basic field model
      http://concord-consortium.github.io/sepa-models/field.html
+3. Pens with rats that age more slowly (in real time, that is)
+     http://concord-consortium.github.io/sepa-models/lifespan.html
 3. Authoring model: clone of (1) above, with JSON authoring  
      http://concord-consortium.github.io/sepa-models/authoring.html
 
